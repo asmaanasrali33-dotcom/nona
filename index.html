@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+<meta charset="UTF-8">
+<title>Love Website</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:linear-gradient(to right,#ff758c,#ff7eb3);
+font-family:Arial;
+color:white;
+text-align:center;
+}
+
+/* 💖 صندوقين */
+.container, .welcome{
+background:rgba(255,255,255,0.15);
+padding:30px;
+border-radius:25px;
+backdrop-filter:blur(10px);
+box-shadow:0 0 20px rgba(255,255,255,0.4);
+margin:10px;
+}
+
+h1{
+font-size:40px;
+}
+
+input{
+padding:12px;
+width:220px;
+border:none;
+border-radius:10px;
+font-size:16px;
+}
+
+.eye{
+cursor:pointer;
+font-size:20px;
+margin-left:5px;
+}
+
+button{
+margin-top:15px;
+padding:12px 20px;
+border:none;
+border-radius:10px;
+background:white;
+color:#ff4f81;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#ff4f81;
+color:white;
+}
+
+/* الصورة */
+img{
+width:300px;
+border-radius:20px;
+margin-top:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- 💖 أول جزء (Welcome) -->
+<div class="welcome">
+
+<h1>💖 Welcome 💖</h1>
+
+<img src="16.jpg" alt="image">
+
+<p>أهلاً بيكي في الموقع 💖</p>
+
+</div>
+
+<!-- 💖 جزء الباسورد -->
+<div class="container">
+
+<h1>💖 Enter Password 💖</h1>
+
+<div>
+<input type="password" id="password" placeholder="Password">
+<span class="eye" onclick="togglePassword()">👁</span>
+</div>
+
+<br>
+
+<button onclick="checkPassword()">
+Open Website
+</button>
+
+</div>
+
+<script>
+
+function checkPassword(){
+
+let pass = document.getElementById("password").value;
+
+if(pass == "25/5/2525"){
+window.location.href = "love.html";
+}
+else{
+alert("Wrong Password 💔");
+}
+
+}
+
+function togglePassword(){
+
+let pass = document.getElementById("password");
+
+if(pass.type === "password"){
+pass.type = "text";
+}else{
+pass.type = "password";
+}
+
+}
+
+</script>
+
+</body>
+</html>

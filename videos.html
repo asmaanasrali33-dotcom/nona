@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Videos</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(to right,#141e30,#243b55);
+color:white;
+text-align:center;
+}
+
+h1{
+margin-top:30px;
+font-size:40px;
+}
+
+.container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+padding:30px;
+}
+
+.box{
+background:rgba(255,255,255,0.15);
+padding:15px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+}
+
+video{
+width:300px;
+border-radius:15px;
+}
+
+.nav{
+margin-top:30px;
+}
+
+a{
+color:white;
+text-decoration:none;
+margin:10px;
+font-size:18px;
+}
+
+a:hover{
+color:#ff4f81;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🎥 Our Videos 🎥</h1>
+
+<div class="container">
+
+<div class="box">
+<video controls>
+<source src="10.mp4" type="video/mp4">
+</video>
+<p>💖 Video 1</p>
+</div>
+
+<div class="box">
+<video controls>
+<source src="20.mp4" type="video/mp4">
+</video>
+<p>💖 Video 2</p>
+</div>
+
+</div>
+
+<!-- التنقل -->
+<div class="nav">
+
+<a href="gallery.html">⬅ Previous</a>
+<a href="counter.html">Next ➡</a>
+
+</div>
+
+</body>
+</html>

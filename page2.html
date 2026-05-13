@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Second Page</title>
+
+<style>
+
+body{
+margin:0;
+padding:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(to right,#ff758c,#ff7eb3);
+font-family:Arial;
+color:white;
+text-align:center;
+}
+
+.container{
+background:rgba(255,255,255,0.15);
+padding:40px;
+border-radius:25px;
+backdrop-filter:blur(10px);
+box-shadow:0 0 20px rgba(255,255,255,0.4);
+}
+
+button{
+padding:15px 25px;
+border:none;
+border-radius:12px;
+font-size:18px;
+cursor:pointer;
+background:white;
+color:#ff4f81;
+transition:0.5s;
+}
+
+button:hover{
+background:#ff4f81;
+color:white;
+transform:scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💖 Welcome My Love 💖</h1>
+
+<p>اضغطي على الزرار ❤️</p>
+
+<button onclick="window.location.href='page2.html'">
+Click Here ❤️
+</button>
+
+</div>
+<div style="text-align:center;margin-top:30px;">
+
+<button onclick="history.back()">⬅ Previous</button>
+
+<button onclick="history.forward()">Next ➡</button>
+
+</div>
+</body>
+</html>

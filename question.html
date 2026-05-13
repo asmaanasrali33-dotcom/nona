@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+<meta charset="UTF-8">
+<title>Question</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+text-align:center;
+background:linear-gradient(to right,#ff7eb3,#ff4f81);
+color:white;
+overflow:hidden;
+}
+
+.box{
+margin-top:120px;
+}
+
+h1{
+font-size:50px;
+}
+
+button{
+margin:15px;
+padding:15px 25px;
+border:none;
+border-radius:12px;
+font-size:18px;
+cursor:pointer;
+position:relative;
+}
+
+.yes{
+background:white;
+color:#ff4f81;
+}
+
+.no{
+background:black;
+color:white;
+position:absolute;
+}
+
+#message{
+display:none;
+margin-top:40px;
+font-size:25px;
+line-height:45px;
+padding:20px;
+}
+
+audio{
+display:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h1 id="q">💖 هتكمل معايا؟ 💖</h1>
+
+<button class="yes" onclick="yes()">نعم 💖</button>
+<button class="no" id="noBtn">لا 💔</button>
+
+<div id="message">
+💖 كنت عارفة إنك هتقول نعم 💖<br><br>
+أنت أجمل اختيار في حياتي ✨<br>
+وبوجودك كل حاجة بقت أحلى 💌
+</div>
+
+</div>
+
+<!-- 🎧 الأغنية -->
+<audio id="music" loop>
+  <source src="30.m4a" type="audio/mp4">
+</audio>
+
+<script>
+
+// زر "لا" بيهرب
+let noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover", function(){
+
+let x = Math.random() * (window.innerWidth - 100);
+let y = Math.random() * (window.innerHeight - 100);
+
+noBtn.style.left = x + "px";
+noBtn.style.top = y + "px";
+
+});
+
+// لو اختار نعم
+function yes(){
+
+document.getElementById("q").style.display = "none";
+document.getElementById("noBtn").style.display = "none";
+
+document.getElementById("message").style.display = "block";
+
+// تشغيل الأغنية
+let music = document.getElementById("music");
+music.play();
+
+}
+
+</script>
+
+<!-- 💖 زرار التنقل بعد التعديل -->
+<div style="margin-top:40px;">
+
+<button onclick="location.href='question.html'">⬅ Previous</button>
+
+<button onclick="location.href='end.html'">Next ➡</button>
+
+</div>
+
+</body>
+</html>
